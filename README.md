@@ -1,1 +1,2 @@
+An interactive Power BI dashboard for analyzing car insurance policies, claims, and customer risk factors. Features dynamic KPIs, demographic segmentation, vehicle analysis, coverage zone insights, and claim trends to support data-driven decisions in insurance risk management and underwriting.
 <img src="https://github.com/sahilnandkar2028-dot/car-insurance-risk-and-claims-analysis/blob/d1981c31721715e5cbbb4c27198f61f474e960b6/DashBoard%20SS.png" alt="Image Description" width="600">
